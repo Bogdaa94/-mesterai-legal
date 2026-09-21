@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politică de Confidențialitate — Mester AI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #111113;
+      color: #e5e5e7;
+      line-height: 1.7;
+      padding: 24px 16px 60px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; color: #fff; }
+    .meta { font-size: 13px; color: #888; margin-bottom: 36px; }
+    h2 { font-size: 17px; font-weight: 700; margin: 32px 0 10px; color: #fff; border-bottom: 1px solid #2a2a2e; padding-bottom: 6px; }
+    h3 { font-size: 14px; font-weight: 600; margin: 20px 0 8px; color: #ccc; }
+    p { margin-bottom: 10px; font-size: 15px; color: #c8c8cc; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; font-size: 15px; color: #c8c8cc; }
+    a { color: #4f8ef7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+    th { background: #1e1e22; color: #fff; padding: 10px 12px; text-align: left; font-weight: 600; }
+    td { padding: 9px 12px; border-bottom: 1px solid #2a2a2e; color: #c8c8cc; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .warning {
+      background: #2a1f0e;
+      border-left: 3px solid #f5a623;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      color: #e0c080;
+      margin: 12px 0;
+    }
+    .footer { margin-top: 48px; font-size: 13px; color: #555; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <h1>Politică de Confidențialitate</h1>
+  <p class="meta">Versiunea 1.1 — Aprilie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</p>
+
+  <h2>1. Introducere</h2>
+  <p>Mester AI respectă confidențialitatea ta. Această Politică explică cum colectăm, folosim și protejăm datele tale personale, conform Regulamentului General privind Protecția Datelor (GDPR - UE 2016/679) și legislației române aplicabile.</p>
+  <p>Operator de date: Bogdan D., Brașov, România</p>
+
+  <h2>2. Datele pe Care le Colectăm</h2>
+  <h3>2.1 Date furnizate de tine</h3>
+  <table>
+    <thead><tr><th>Categorie</th><th>Date</th><th>Scop</th></tr></thead>
+    <tbody>
+      <tr><td>Cont</td><td>Nume, adresă email</td><td>Autentificare, comunicare</td></tr>
+      <tr><td>Utilizare</td><td>Istoricul problemelor și conversațiilor AI</td><td>Funcționarea serviciului, RAG</td></tr>
+      <tr><td>Forum</td><td>Postări, comentarii, voturi</td><td>Funcționarea forumului</td></tr>
+      <tr><td>Meșteri</td><td>Date de contact, locație</td><td>Directorul de meșteri</td></tr>
+      <tr><td>Fotografii</td><td>Imagini atașate de utilizator la descrierea problemei</td><td>Analiză vizuală AI (Gemini Vision) — nu sunt stocate permanent</td></tr>
+      <tr><td>Înregistrări audio</td><td>Clipuri audio înregistrate pentru descrierea problemei (Pro)</td><td>Transcriere AI — nu sunt stocate permanent</td></tr>
+      <tr><td>Locație</td><td>Coordonate GPS (cu acordul explicit al utilizatorului)</td><td>Găsire meșteri în zonă — stocată în preferințele contului</td></tr>
+      <tr><td>Consimțământ</td><td>Data și versiunea acceptării</td><td>Audit legal GDPR</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2.2 Date colectate automat</h3>
+  <table>
+    <thead><tr><th>Categorie</th><th>Date</th><th>Scop</th></tr></thead>
+    <tbody>
+      <tr><td>Tehnice</td><td>Tip dispozitiv, OS, versiune app</td><td>Depanare tehnică</td></tr>
+      <tr><td>Utilizare</td><td>Ultima activitate, frecvența utilizării</td><td>Îmbunătățirea serviciului</td></tr>
+      <tr><td>Autentificare</td><td>Provider (email/Google/Apple), UID Firebase</td><td>Securitate cont</td></tr>
+    </tbody>
+  </table>
+
+  <h3>2.3 Permisiuni utilizate de aplicație</h3>
+  <table>
+    <thead><tr><th>Permisiune</th><th>Scop</th><th>Obligatorie?</th></tr></thead>
+    <tbody>
+      <tr><td>Camera (CAMERA)</td><td>Fotografierea problemelor din locuință pentru analiză AI</td><td>Nu — opțional, la cererea utilizatorului</td></tr>
+      <tr><td>Microfon (RECORD_AUDIO)</td><td>Înregistrarea descrierii vocale a problemei (funcție Pro)</td><td>Nu — opțional, activat explicit de utilizator</td></tr>
+      <tr><td>Locație (ACCESS_FINE_LOCATION)</td><td>Găsirea meșterilor din zona utilizatorului</td><td>Nu — opțional, activat explicit din aplicație</td></tr>
+      <tr><td>Notificări (POST_NOTIFICATIONS)</td><td>Trimiterea notificărilor despre forum și meșteri</td><td>Nu — opțional, poate fi dezactivat din sistem</td></tr>
+    </tbody>
+  </table>
+  <p>Aplicația solicită fiecare permisiune doar în momentul în care funcția respectivă este folosită pentru prima dată. Poți revoca orice permisiune oricând din Setările dispozitivului.</p>
+
+  <h3>2.4 Date pe care NU le colectăm</h3>
+  <ul>
+    <li>❌ Date biometrice</li>
+    <li>❌ Date despre sănătate</li>
+    <li>❌ Date financiare sau de card</li>
+    <li>❌ Contacte din telefon</li>
+    <li>❌ Fotografiile nu sunt stocate pe serverele noastre — sunt trimise direct la Gemini și procesate în timp real</li>
+    <li>❌ Înregistrările audio nu sunt stocate — sunt transcrise și șterse imediat</li>
+  </ul>
+
+  <h2>3. Cum Folosim Datele</h2>
+  <table>
+    <thead><tr><th>Scop</th><th>Baza legală GDPR</th></tr></thead>
+    <tbody>
+      <tr><td>Furnizarea serviciului AI</td><td>Art. 6(1)(b) — executarea contractului</td></tr>
+      <tr><td>Trimiterea mesajelor la Google Gemini</td><td>Art. 6(1)(a) — consimțământ explicit</td></tr>
+      <tr><td>Salvarea istoricului în Firestore</td><td>Art. 6(1)(b) — executarea contractului</td></tr>
+      <tr><td>Îmbunătățirea RAG (cunoștințe AI)</td><td>Art. 6(1)(f) — interes legitim</td></tr>
+      <tr><td>Comunicări de marketing</td><td>Art. 6(1)(a) — consimțământ (opțional)</td></tr>
+      <tr><td>Audit legal (consimțământ GDPR)</td><td>Art. 6(1)(c) — obligație legală</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Cu Cine Partajăm Datele</h2>
+  <h3>4.1 Google Gemini (procesare AI)</h3>
+  <div class="warning">⚠️ Important: Mesajele tale, descrierile problemelor, fotografiile atașate și înregistrările audio sunt transmise către Google LLC (SUA) pentru procesare prin modelul Gemini. Aceste date sunt procesate în timp real și nu sunt stocate de Mester AI. Google nu folosește datele tale pentru antrenarea modelelor Gemini (conform Google Cloud Terms). Transfer internațional: SUA — protejat prin Clauze Contractuale Standard (SCC).</div>
+  <p><a href="https://policies.google.com/privacy" target="_blank">Politica de confidențialitate Google →</a></p>
+
+  <h3>4.2 Google Firebase (infrastructură)</h3>
+  <ul>
+    <li>Firebase Authentication — gestionarea conturilor</li>
+    <li>Cloud Firestore — stocarea datelor</li>
+    <li>Serverele sunt localizate în Europa (eu-west)</li>
+  </ul>
+  <p><a href="https://cloud.google.com/terms/data-processing-addendum" target="_blank">Google Cloud Data Processing Addendum →</a></p>
+
+  <h3>4.3 RevenueCat (gestionare abonamente)</h3>
+  <p>Procesează informații despre abonamentul tău. Nu primește date de card — acestea rămân la Apple/Google.</p>
+  <p><a href="https://www.revenuecat.com/privacy" target="_blank">Politica de confidențialitate RevenueCat →</a></p>
+
+  <h3>4.4 Apple / Google (plăți)</h3>
+  <p>Procesează plățile pentru abonamente Pro. Datele financiare sunt gestionate exclusiv de Apple/Google.</p>
+
+  <h3>4.5 Nu vindem datele tale</h3>
+  <p>Mester AI nu vinde, nu închiriază și nu comercializează datele tale personale către terți.</p>
+
+  <h2>5. Transferuri Internaționale</h2>
+  <p>Datele tale pot fi transferate în afara UE (în special în SUA, unde operează Google). Aceste transferuri sunt protejate prin:</p>
+  <ul>
+    <li>Clauze Contractuale Standard (SCC) aprobate de Comisia Europeană</li>
+    <li>Decizia de adecvare UE-SUA (Data Privacy Framework)</li>
+  </ul>
+
+  <h2>6. Cât Timp Păstrăm Datele</h2>
+  <table>
+    <thead><tr><th>Categorie</th><th>Perioadă</th></tr></thead>
+    <tbody>
+      <tr><td>Date de cont</td><td>Până la ștergerea contului + 30 zile</td></tr>
+      <tr><td>Istoricul conversațiilor</td><td>Până la ștergerea contului</td></tr>
+      <tr><td>Fotografii atașate</td><td>Nu sunt stocate — procesate în timp real și șterse imediat</td></tr>
+      <tr><td>Înregistrări audio</td><td>Nu sunt stocate — transcrise și șterse imediat</td></tr>
+      <tr><td>Locație GPS</td><td>Stocată în preferințele contului — ștearsă odată cu contul</td></tr>
+      <tr><td>Consimțământ GDPR</td><td>5 ani (obligație legală de audit)</td></tr>
+      <tr><td>Date forum</td><td>Până la ștergerea contului / postării</td></tr>
+      <tr><td>Date meșteri</td><td>Până la retragerea înscrierii + 30 zile</td></tr>
+      <tr><td>Date anonimizate RAG</td><td>Nelimitat (nu conțin date personale)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>7. Drepturile Tale (GDPR)</h2>
+  <table>
+    <thead><tr><th>Drept</th><th>Cum îl exerciți</th></tr></thead>
+    <tbody>
+      <tr><td>Acces — să știi ce date deținem</td><td>Email la contact@mesterai.ro</td></tr>
+      <tr><td>Rectificare — corectarea datelor incorecte</td><td>Din Setări sau email</td></tr>
+      <tr><td>Ștergere — „dreptul de a fi uitat"</td><td>Setări → Șterge contul (automat)</td></tr>
+      <tr><td>Portabilitate — datele în format electronic</td><td>Email la contact@mesterai.ro</td></tr>
+      <tr><td>Opoziție — să te opui prelucrării</td><td>Email la contact@mesterai.ro</td></tr>
+      <tr><td>Retragere consimțământ</td><td>Setări → Confidențialitate</td></tr>
+      <tr><td>Restricționare — limitarea prelucrării</td><td>Email la contact@mesterai.ro</td></tr>
+    </tbody>
+  </table>
+  <p>Răspundem în 30 de zile de la solicitare.</p>
+
+  <h2>8. Transparență AI (EU AI Act)</h2>
+  <ul>
+    <li>Ești informat că Mester AI folosește sisteme AI generative</li>
+    <li>Mester AI este clasificat ca sistem AI cu risc scăzut (asistență informativă)</li>
+    <li>Toate răspunsurile AI sunt marcate vizibil în Aplicație</li>
+    <li>Ai dreptul să soliciți explicații despre modul de funcționare al sistemului</li>
+    <li>Ai dreptul să raportezi răspunsuri problematice (buton „Raportează" în Aplicație)</li>
+    <li>Nu luăm decizii automate cu efect juridic sau impact semnificativ asupra ta</li>
+  </ul>
+  <p>Procesorul AI: Google LLC, prin modelul Gemini 2.0 Flash.</p>
+  <p>Scopul procesării: Generarea de recomandări informative pentru probleme de locuință.</p>
+
+  <h2>9. Securitatea Datelor</h2>
+  <ul>
+    <li>Criptare în tranzit: TLS 1.3</li>
+    <li>Criptare la repaus: Firebase encryption at-rest</li>
+    <li>Autentificare: Firebase Auth cu token-uri securizate</li>
+    <li>Acces restricționat: Security Rules Firestore — fiecare utilizator accesează doar propriile date</li>
+    <li>Audit trail: Consimțământul salvat cu timestamp pentru audit legal</li>
+  </ul>
+
+  <h2>10. Copii și Minori</h2>
+  <p>Serviciul este destinat persoanelor cu vârsta minimă de 16 ani (conform GDPR Art. 8 pentru România). Nu colectăm intenționat date de la persoane sub 16 ani. Dacă descoperim că am colectat astfel de date, le vom șterge imediat.</p>
+
+  <h2>11. Cookie-uri și Tracking</h2>
+  <p>Aplicația mobilă Mester AI nu folosește cookie-uri. Firebase poate utiliza identificatori de dispozitiv pentru funcționalitate (nu pentru publicitate). Nu urmărim comportamentul tău în scopuri publicitare.</p>
+
+  <h2>12. Modificări ale Politicii</h2>
+  <p>Vom notifica utilizatorii cu cel puțin 15 zile înainte de orice modificare semnificativă. La modificarea Politicii, versiunea consimțământului se incrementează și vom solicita acceptarea din nou.</p>
+
+  <h2>13. Autoritatea de Supraveghere</h2>
+  <p>Ai dreptul să depui o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP).</p>
+  <p><a href="https://www.anspdcp.ro" target="_blank">anspdcp.ro →</a></p>
+  <p>Email: anspdcp@dataprotection.ro | Telefon: +40.318.059.211</p>
+
+  <h2>14. Contact</h2>
+  <p>Email: <a href="mailto:contact@mesterai.ro">contact@mesterai.ro</a></p>
+  <p>Website: mesterai.ro</p>
+  <p>Adresă: Brașov, România</p>
+  <p>Răspundem în maxim 30 de zile lucrătoare.</p>
+
+  <h2>15. Digital Services Act (DSA)</h2>
+  <p>Mester AI include un forum unde utilizatorii pot posta conținut. Conform DSA:</p>
+  <ul>
+    <li>Ai dreptul să raportezi conținut ilegal sau dăunător</li>
+    <li>Moderăm conținutul raportat în termen de 72 de ore</li>
+    <li>Poți contesta deciziile de moderare prin email la contact@mesterai.ro</li>
+  </ul>
+
+  <div class="footer">Versiunea 1.1 — Aprilie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</div>
+</div>
+</body>
+</html>
