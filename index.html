@@ -42,7 +42,7 @@
 <body>
 <div class="container">
   <h1>Politică de Confidențialitate</h1>
-  <p class="meta">Versiunea 1.2 — Noiembrie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</p>
+  <p class="meta">Versiunea 1.3 — 15 noiembrie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</p>
 
   <h2>1. Introducere</h2>
   <p>Mester AI respectă confidențialitatea ta. Această Politică explică cum colectăm, folosim și protejăm datele tale personale, conform Regulamentului General privind Protecția Datelor (GDPR - UE 2016/679) și legislației române aplicabile.</p>
@@ -61,6 +61,7 @@
       <tr><td>Meșteri</td><td>Date de contact, locație</td><td>Directorul de meșteri</td></tr>
       <tr><td>Contactare meșter</td><td>Meșterul contactat, categoria, urgența, orașul, canalul (WhatsApp/SMS/apel) și data — NU salvăm textul raportului</td><td>Statistici de contact și reminder pentru evaluare</td></tr>
       <tr><td>Fotografii</td><td>Imagini atașate de utilizator la descrierea problemei</td><td>Analiză vizuală AI (Gemini Vision) — nu sunt stocate permanent</td></tr>
+      <tr><td>Selfie de verificare meșter</td><td>O poză selfie făcută live la înscrierea ca meșter</td><td>Verificare manuală a identității — stocată PRIVAT, vizibilă doar echipei, nefolosită public, ștearsă la ștergerea contului</td></tr>
       <tr><td>Înregistrări audio</td><td>Clipuri audio înregistrate pentru descrierea problemei</td><td>Transcriere AI — nu sunt stocate permanent</td></tr>
       <tr><td>Locație</td><td>Coordonate GPS (cu acordul explicit al utilizatorului)</td><td>Găsire meșteri în zonă — stocată în preferințele contului</td></tr>
       <tr><td>Consimțământ</td><td>Data și versiunea acceptării</td><td>Audit legal GDPR</td></tr>
@@ -83,7 +84,7 @@
   <table>
     <thead><tr><th>Permisiune</th><th>Scop</th><th>Obligatorie?</th></tr></thead>
     <tbody>
-      <tr><td>Camera (CAMERA)</td><td>Fotografierea problemelor din locuință pentru analiză AI</td><td>Nu — opțional, la cererea utilizatorului</td></tr>
+      <tr><td>Camera (CAMERA)</td><td>Fotografierea problemelor din locuință pentru analiză AI; selfie de verificare la înscrierea ca meșter</td><td>Nu — opțional, la cererea utilizatorului</td></tr>
       <tr><td>Microfon (RECORD_AUDIO)</td><td>Înregistrarea descrierii vocale a problemei</td><td>Nu — opțional, activat explicit de utilizator</td></tr>
       <tr><td>Locație (ACCESS_FINE_LOCATION)</td><td>Găsirea meșterilor din zona utilizatorului</td><td>Nu — opțional, activat explicit din aplicație</td></tr>
       <tr><td>Notificări (POST_NOTIFICATIONS)</td><td>Trimiterea notificărilor despre forum și meșteri</td><td>Nu — opțional, poate fi dezactivat din sistem</td></tr>
@@ -97,7 +98,7 @@
     <li>❌ Date despre sănătate</li>
     <li>❌ Date financiare sau de card</li>
     <li>❌ Contacte din telefon</li>
-    <li>❌ Fotografiile nu sunt stocate pe serverele noastre — sunt trimise direct la Gemini și procesate în timp real</li>
+    <li>❌ Pozele problemelor nu sunt stocate pe serverele noastre — sunt trimise direct la Gemini și procesate în timp real. Excepție: selfie-ul de verificare al meșterilor este stocat PRIVAT (vezi secțiunea 2.1), vizibil doar echipei și șters la ștergerea contului.</li>
     <li>❌ Înregistrările audio nu sunt stocate — sunt transcrise și șterse imediat</li>
   </ul>
 
@@ -125,7 +126,7 @@
   <ul>
     <li>Firebase Authentication — gestionarea conturilor</li>
     <li>Cloud Firestore — stocarea datelor</li>
-    <li>Serverele sunt localizate în Europa (eu-west)</li>
+    <li>Datele aplicației (cont, conversații, probleme) sunt stocate în Uniunea Europeană (Frankfurt, Germania); fotografiile (poza de profil și selfie-ul) sunt stocate în SUA — vezi secțiunea 17.</li>
   </ul>
   <p><a href="https://cloud.google.com/terms/data-processing-addendum" target="_blank">Google Cloud Data Processing Addendum →</a></p>
 
@@ -232,12 +233,40 @@
     <li>Poți contesta deciziile de moderare prin email la suportmesterai@gmail.com</li>
   </ul>
 
-  <div class="footer">Versiunea 1.2 — Noiembrie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</div>
+  <h2 id="stergere-cont">16. Ștergerea contului Mester AI</h2>
+  <p>Aplicația e dezvoltată sub marca FLARA Tech de Bogdan D. (operator de date).</p>
+  <h3>Din aplicație</h3>
+  <p>Deschide <strong>Profil → Șterge contul</strong> și confirmă cu parola ta (sau cu contul Google, dacă te-ai autentificat prin Google). Ștergerea este imediată și definitivă.</p>
+  <h3>Fără aplicație</h3>
+  <p>Trimite un email la <a href="mailto:suportmesterai@gmail.com">suportmesterai@gmail.com</a>, de pe adresa de email a contului, cu subiectul „Ștergere cont Mester AI”. Răspundem și ștergem datele în maximum 30 de zile.</p>
+  <h3>Ce se șterge</h3>
+  <ul>
+    <li>Contul, profilul și poza de profil</li>
+    <li>Problemele și conversațiile cu AI</li>
+    <li>Notificările, jurnalul și mementourile</li>
+    <li>Cererea de meșter și selfie-ul de verificare</li>
+    <li>Postările și comentariile din forum</li>
+  </ul>
+  <h3>Ce se poate păstra</h3>
+  <ul>
+    <li>Rapoarte tehnice anonime de erori (Firebase Crashlytics), cel mult 90 de zile</li>
+    <li>Notele date meșterilor rămân, dar anonimizate (fără nume și fără comentariu)</li>
+    <li>Date pe care legea ne obligă să le păstrăm, dacă există</li>
+  </ul>
+
+  <h2 id="unde-stocam">17. Unde sunt stocate datele</h2>
+  <ul>
+    <li>Datele aplicației (cont, conversații, probleme) sunt stocate în Uniunea Europeană (Frankfurt, Germania), pe Google Cloud.</li>
+    <li>Fotografiile (poza de profil și selfie-ul de verificare al meșterilor) sunt stocate de Google Cloud în Statele Unite, pe baza EU-US Data Privacy Framework și a Clauzelor Contractuale Standard.</li>
+    <li>Procesarea AI se face prin Google Gemini, pe plan plătit, fără folosirea conversațiilor pentru antrenarea modelelor.</li>
+  </ul>
+
+  <div class="footer">Versiunea 1.3 — 15 noiembrie 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, România</div>
 
   <hr style="border:none;border-top:1px solid #2a2a2e;margin:56px 0 36px;" />
 
   <h1 id="en">Privacy Policy</h1>
-  <p class="meta">Version 1.2 — November 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, Romania</p>
+  <p class="meta">Version 1.3 — 15 November 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, Romania</p>
   <div class="warning">ℹ️ This is a translation; the Romanian version prevails.</div>
 
   <h2>1. Introduction</h2>
@@ -257,6 +286,7 @@
       <tr><td>Craftsmen</td><td>Contact details, location</td><td>Craftsmen directory</td></tr>
       <tr><td>Craftsman contact</td><td>The craftsman contacted, category, urgency, town, channel (WhatsApp/SMS/call) and date — we do NOT store the report text</td><td>Contact statistics and rating reminder</td></tr>
       <tr><td>Photos</td><td>Images attached by the user to the problem description</td><td>AI visual analysis (Gemini Vision) — not stored permanently</td></tr>
+      <tr><td>Craftsman verification selfie</td><td>A live selfie photo taken when registering as a craftsman</td><td>Manual identity verification — stored PRIVATELY, visible only to the team, never used publicly, deleted when the account is deleted</td></tr>
       <tr><td>Audio recordings</td><td>Audio clips recorded for the problem description</td><td>AI transcription — not stored permanently</td></tr>
       <tr><td>Location</td><td>GPS coordinates (with the user’s explicit consent)</td><td>Finding craftsmen nearby — stored in account preferences</td></tr>
       <tr><td>Consent</td><td>Date and version of acceptance</td><td>GDPR legal audit</td></tr>
@@ -279,7 +309,7 @@
   <table>
     <thead><tr><th>Permission</th><th>Purpose</th><th>Required?</th></tr></thead>
     <tbody>
-      <tr><td>Camera (CAMERA)</td><td>Photographing home problems for AI analysis</td><td>No — optional, at the user’s request</td></tr>
+      <tr><td>Camera (CAMERA)</td><td>Photographing home problems for AI analysis; verification selfie when registering as a craftsman</td><td>No — optional, at the user’s request</td></tr>
       <tr><td>Microphone (RECORD_AUDIO)</td><td>Recording the voice description of the problem</td><td>No — optional, explicitly enabled by the user</td></tr>
       <tr><td>Location (ACCESS_FINE_LOCATION)</td><td>Finding craftsmen in the user’s area</td><td>No — optional, explicitly enabled in the app</td></tr>
       <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Sending notifications about forum and craftsmen</td><td>No — optional, can be disabled from the system</td></tr>
@@ -293,7 +323,7 @@
     <li>❌ Health data</li>
     <li>❌ Financial or card data</li>
     <li>❌ Phone contacts</li>
-    <li>❌ Photos are not stored on our servers — they are sent directly to Gemini and processed in real time</li>
+    <li>❌ Problem photos are not stored on our servers — they are sent directly to Gemini and processed in real time. Exception: the craftsman verification selfie is stored PRIVATELY (see section 2.1), visible only to the team and deleted when the account is deleted.</li>
     <li>❌ Audio recordings are not stored — they are transcribed and deleted immediately</li>
   </ul>
 
@@ -321,7 +351,7 @@
   <ul>
     <li>Firebase Authentication — account management</li>
     <li>Cloud Firestore — data storage</li>
-    <li>Servers are located in Europe (eu-west)</li>
+    <li>App data (account, conversations, problems) is stored in the European Union (Frankfurt, Germany); photos (profile photo and selfie) are stored in the USA — see section 17.</li>
   </ul>
   <p><a href="https://cloud.google.com/terms/data-processing-addendum" target="_blank">Google Cloud Data Processing Addendum →</a></p>
 
@@ -428,7 +458,35 @@
     <li>You can challenge moderation decisions by email to suportmesterai@gmail.com</li>
   </ul>
 
-  <div class="footer">Version 1.2 — November 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, Romania</div>
+  <h2 id="delete-account">16. Delete your Mester AI account</h2>
+  <p>The app is developed under the FLARA Tech brand by Bogdan D. (data controller).</p>
+  <h3>From the app</h3>
+  <p>Open <strong>Profile → Delete account</strong> and confirm with your password (or with your Google account, if you signed in with Google). Deletion is immediate and permanent.</p>
+  <h3>Without the app</h3>
+  <p>Send an email to <a href="mailto:suportmesterai@gmail.com">suportmesterai@gmail.com</a>, from the email address of your account, with the subject “Delete Mester AI account”. We reply and delete your data within a maximum of 30 days.</p>
+  <h3>What is deleted</h3>
+  <ul>
+    <li>The account, profile and profile photo</li>
+    <li>Problems and AI conversations</li>
+    <li>Notifications, journal and reminders</li>
+    <li>The craftsman application and the verification selfie</li>
+    <li>Forum posts and comments</li>
+  </ul>
+  <h3>What may be kept</h3>
+  <ul>
+    <li>Anonymous technical error reports (Firebase Crashlytics), for at most 90 days</li>
+    <li>Ratings given to craftsmen remain, but anonymized (without name or comment)</li>
+    <li>Data we are legally required to keep, if any</li>
+  </ul>
+
+  <h2 id="where-data-stored">17. Where your data is stored</h2>
+  <ul>
+    <li>App data (account, conversations, problems) is stored in the European Union (Frankfurt, Germany), on Google Cloud.</li>
+    <li>Photos (the profile photo and the craftsman verification selfie) are stored by Google Cloud in the United States, under the EU-US Data Privacy Framework and the Standard Contractual Clauses.</li>
+    <li>AI processing is done through Google Gemini, on a paid plan, without using conversations to train the models.</li>
+  </ul>
+
+  <div class="footer">Version 1.3 — 15 November 2026 &nbsp;|&nbsp; Mester AI — Bogdan D., Brașov, Romania</div>
 </div>
 </body>
 </html>
