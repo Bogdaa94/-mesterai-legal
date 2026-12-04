@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meșter AI pentru casa ta</title>
+<meta name="description" content="Descrii problema din casă (text, voce sau poză) și afli ce poate fi, ce poți face singur și când ai nevoie de un meșter. Gratuit pe Android.">
+<meta property="og:title" content="Meșter AI: afli ce are casa ta, înainte să suni pe cineva">
+<meta property="og:description" content="Diagnostic gratuit pentru problemele din casă. Gratuit pe Android.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<style>
+  :root{
+    --bg:#faf7f2;
+    --ink:#1d1b18;
+    --muted:#6a655d;
+    --line:#e4ddd1;
+    --accent:#c4501b;
+    --accent-dark:#9f3f13;
+    --card:#ffffff;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#161412;
+      --ink:#f3eee6;
+      --muted:#a9a196;
+      --line:#2f2a25;
+      --accent:#e8743a;
+      --accent-dark:#f08a55;
+      --card:#201d1a;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px}
+  header{padding:28px 0 8px}
+  .brand{font-weight:700;letter-spacing:.02em;font-size:15px}
+  .brand span{color:var(--accent)}
+  .tag{
+    display:inline-block;margin-top:28px;
+    border:1px solid var(--accent);color:var(--accent);
+    padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;
+  }
+  h1{font-size:clamp(30px,8vw,42px);line-height:1.12;margin:16px 0 14px;letter-spacing:-.02em}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 26px}
+  .btn{
+    display:block;text-align:center;
+    background:var(--accent);color:#fff;text-decoration:none;
+    font-weight:700;font-size:18px;
+    padding:16px 22px;border-radius:12px;
+  }
+  .btn:hover,.btn:focus-visible{background:var(--accent-dark)}
+  .btn-note{font-size:13px;color:var(--muted);text-align:center;margin:10px 0 0}
+  section{padding:38px 0 0}
+  h2{font-size:22px;margin:0 0 14px;letter-spacing:-.01em}
+  .offer{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .offer li{
+    background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:14px 16px;
+  }
+  .offer strong{display:block;margin-bottom:2px}
+  .offer span{color:var(--muted);font-size:15px}
+  .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:14px}
+  .steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+  .steps li::before{
+    content:counter(s);flex:none;
+    width:30px;height:30px;border-radius:50%;
+    background:var(--ink);color:var(--bg);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:700;font-size:14px;margin-top:1px;
+  }
+  .real{
+    background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px;color:var(--muted);font-size:15px;
+  }
+  .real strong{color:var(--ink)}
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{margin:10px 0 0;color:var(--muted);font-size:15px}
+  .cta2{padding:38px 0 0}
+  footer{padding:40px 0 48px;color:var(--muted);font-size:13px}
+  footer a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">Meșter <span>AI</span></div>
+    <span class="tag">Pentru casa ta · gratuit pe Android</span>
+    <h1>Ce are casa ta? Afli înainte să suni pe cineva.</h1>
+    <p class="lead">Descrii problema în cuvintele tale, prin voce sau cu o poză. Meșter AI îți spune ce poate fi, ce poți verifica singur și când e cazul să chemi un meșter.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=ro.mesterai.app&referrer=utm_source%3Dfacebook%26utm_medium%3Dpaid%26utm_campaign%3Duseri_brasov">Instalează pe Google Play</a>
+    <p class="btn-note">Gratuit. Disponibil acum pe Android.</p>
+  </header>
+
+  <section>
+    <h2>Ce primești</h2>
+    <ul class="offer">
+      <li><strong>Ce poate fi problema</strong><span>Robinet care picură, calorifer rece, igrasie, priză care nu merge, centrală care se oprește.</span></li>
+      <li><strong>Ce poți face singur</strong><span>Pași simpli pentru lucrurile mărunte, ca să nu chemi un meșter degeaba.</span></li>
+      <li><strong>Materiale și un interval de preț</strong><span>Ce ți-ar trebui și cam cât costă, ca să știi la ce să te aștepți.</span></li>
+      <li><strong>Un meșter, când e nevoie</strong><span>Îl contactezi direct pe WhatsApp, SMS sau telefon. Rețeaua de meșteri pornește din Brașov și crește oraș cu oraș.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cum funcționează</h2>
+    <ol class="steps">
+      <li><div><strong>Descrii problema</strong><br><span style="color:var(--muted)">Scrii, vorbești sau faci o poză.</span></div></li>
+      <li><div><strong>Afli ce poate fi</strong><br><span style="color:var(--muted)">Primești explicația și pașii de verificat.</span></div></li>
+      <li><div><strong>Decizi</strong><br><span style="color:var(--muted)">O rezolvi singur sau contactezi un meșter din zona ta.</span></div></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Siguranța pe primul loc</h2>
+    <div class="real"><strong>La gaz și curent nu riscăm.</strong> Dacă descrii ceva periculos, cum ar fi miros de gaz sau o priză care scânteiază, aplicația îți spune întâi cum te pui în siguranță și cui să te adresezi. Estimările de preț sunt orientative, iar diagnosticul final îl pune meșterul la fața locului.</div>
+  </section>
+
+  <section class="faq">
+    <h2>Întrebări frecvente</h2>
+    <details>
+      <summary>Costă ceva?</summary>
+      <p>Nu. Aplicația e gratuită pentru proprietari.</p>
+    </details>
+    <details>
+      <summary>Funcționează și dacă nu sunt din Brașov?</summary>
+      <p>Da. Diagnosticul și sfaturile merg oriunde în țară. Meșteri avem deocamdată în Brașov, iar rețeaua se extinde oraș cu oraș.</p>
+    </details>
+    <details>
+      <summary>Am iPhone. Pot folosi aplicația?</summary>
+      <p>Momentan aplicația este disponibilă doar pe Android. Versiunea pentru iPhone urmează.</p>
+    </details>
+    <details>
+      <summary>Cu cine vorbesc dacă am o întrebare?</summary>
+      <p>Scrie-ne la <a href="mailto:suport.mesterai@gmail.com">suport.mesterai@gmail.com</a>.</p>
+    </details>
+  </section>
+
+  <div class="cta2">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=ro.mesterai.app&referrer=utm_source%3Dfacebook%26utm_medium%3Dpaid%26utm_campaign%3Duseri_brasov">Instalează Meșter AI</a>
+  </div>
+
+  <footer>
+    <div>Meșter AI · by FLARA Tech · AI-ul te ajută. Meșterul o rezolvă.</div>
+    <div><a href="https://bogdaa94.github.io/-mesterai-legal/">Politica de confidențialitate</a></div>
+  </footer>
+
+</div>
+</body>
+</html>
